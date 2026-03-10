@@ -1,0 +1,8 @@
+{
+  "uuid": "net-monitor@local",
+  "name": "Network Monitor",
+  "description": "Displays total network usage (download/upload) since boot in the top bar",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": "",
+  "version": 1
+}
